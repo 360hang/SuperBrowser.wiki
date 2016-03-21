@@ -6,3 +6,4 @@
 | app://wechat | |  跳转到微信 |
 | app://weixin | |  跳转到微信 |
 | app://apply | | 申请成为服务者 |
+| app://copy?text=这里是要拷贝的文字 | string text 要拷贝的文字 |
