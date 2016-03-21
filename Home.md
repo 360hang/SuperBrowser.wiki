@@ -2,4 +2,7 @@
 
 | 指令        | 参数说明           | 指令说明  |
 | ------------- |:-------------:| -----:|
-| app://category?category_id=1&category_name=影像 |	int category_id 分类ID  | 跳转到指定的分类页面  |
+| app://category?category_id=1&category_name=影像 |	int category_id 分类ID <br/> string category_name 分类名  | 跳转到指定的分类页面  |
+| app://wechat | |  跳转到微信 |
+| app://weixin | |  跳转到微信 |
+| app://apply | | 申请成为服务者 |
