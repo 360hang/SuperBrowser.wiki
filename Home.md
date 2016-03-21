@@ -9,3 +9,4 @@
 | app://copy?text=这里是要拷贝的文字 | string text 要拷贝的文字 | 拷贝文字到剪切板 |
 | app://share/button?photo=http://xxxx/xxxx.png&text=这里是分享的文字&url=http://www.baidu.com/ | string photo 图片URL <br/> string text 要分享的文字 <br/> string url 分享的URL    | 显示分享按钮，用户点击后，自动触发分享 |
 | app://share?photo=http://xxxx/xxxx.png&text=这里是分享的文字&url=http://www.baidu.com/ | string photo 图片URL <br/> string text 要分享的文字 <br/> string url 分享的URL    | 分享链接 |
+| app://video/play | | 播放视频 |
