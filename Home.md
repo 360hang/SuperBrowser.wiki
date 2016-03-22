@@ -10,7 +10,7 @@
 | app://login?go=http://www.baidu.com/ | string go 登录后要加载的地址  | 使用App的登录 |
 | app://share/button?photo=http://xxxx/xxxx.png&text=这里是分享的文字&url=http://www.baidu.com/ | string photo 图片URL <br/> string text 要分享的文字 <br/> string url 分享的URL    | 显示分享按钮，用户点击后，自动触发分享 |
 | app://share?photo=http://xxxx/xxxx.png&text=这里是分享的文字&url=http://www.baidu.com/ | string photo 图片URL <br/> string text 要分享的文字 <br/> string url 分享的URL    | 分享链接 |
-| app://video/play | | 播放视频 |
+| app://video/play?url=http://xxx.mp4 | string url 要播放的视频 | 播放视频 |
 | app://shop?shop_id=123 | int shop_id 店铺ID | 查看店铺详情 |
 | app://product?product_id=123 | int product_id 服务ID | 查看服务详情 |
 | app://order?product_id=123 | int product_id 服务ID | 下订单 |
